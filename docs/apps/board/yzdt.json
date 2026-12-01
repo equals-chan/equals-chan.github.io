@@ -1,1341 +1,159 @@
 {
-  "date": "20261130",
+  "date": "20261201",
   "title": "昨日涨跌停",
   "note": "由 stock-web backend/jobs/board_export.py 生成，勿手改",
   "defaultCollapsed": false,
   "layout": "flow",
   "columns": [
     {
-      "title": "机械设备",
-      "collapsed": true,
+      "title": "有色",
+      "collapsed": false,
       "stocks": [
         {
-          "code": "000988",
-          "name": "华工科技",
-          "tag": "2连板",
+          "code": "600111",
+          "name": "北方稀土",
+          "tag": "首板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 55.03,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002008",
-          "name": "大族激光",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 36.82,
-          "pctChange": 10.0
-        },
-        {
-          "code": "300567",
-          "name": "精测电子",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 26.05,
-          "pctChange": 20.0
-        },
-        {
-          "code": "002837",
-          "name": "英维克",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 22.32,
-          "pctChange": 9.99
-        },
-        {
-          "code": "688627",
-          "name": "精智达",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 19.63,
-          "pctChange": 20.0
-        },
-        {
-          "code": "002164",
-          "name": "宁波东力",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 18.91,
+          "amount": 37.95,
           "pctChange": 10.01
         },
         {
-          "code": "603667",
-          "name": "五洲新春",
-          "tag": "2连板",
+          "code": "000831",
+          "name": "中国稀土",
+          "tag": "首板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 15.74,
+          "amount": 23.9,
+          "pctChange": 9.99
+        },
+        {
+          "code": "600392",
+          "name": "盛和资源",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 14.24,
           "pctChange": 10.0
         },
         {
-          "code": "603283",
-          "name": "赛腾股份",
-          "tag": "2连板",
+          "code": "600259",
+          "name": "中稀有色",
+          "tag": "首板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 12.94,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002975",
-          "name": "博杰股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 10.77,
-          "pctChange": 9.99
-        },
-        {
-          "code": "688485",
-          "name": "九州一轨",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 10.46,
-          "pctChange": 20.01
-        },
-        {
-          "code": "002979",
-          "name": "雷赛智能",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 9.13,
-          "pctChange": 9.99
-        },
-        {
-          "code": "300461",
-          "name": "田中精机",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 7.11,
-          "pctChange": 20.01
-        },
-        {
-          "code": "603337",
-          "name": "杰克科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 6.42,
-          "pctChange": 9.99
-        },
-        {
-          "code": "002272",
-          "name": "川润股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 5.97,
-          "pctChange": 10.04
-        },
-        {
-          "code": "002779",
-          "name": "中坚科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 5.9,
+          "amount": 12.56,
           "pctChange": 10.0
         },
         {
-          "code": "002046",
-          "name": "国机精工",
-          "tag": "2连板",
+          "code": "600366",
+          "name": "宁波韵升",
+          "tag": "首板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 5.83,
-          "pctChange": 9.99
+          "amount": 7.0,
+          "pctChange": 10.0
         },
         {
-          "code": "600114",
-          "name": "东睦股份",
-          "tag": "2连板",
+          "code": "301141",
+          "name": "中科磁业",
+          "tag": "首板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 5.23,
-          "pctChange": 10.02
-        },
-        {
-          "code": "688827",
-          "name": "钶锐锶",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 4.61,
+          "amount": 3.02,
           "pctChange": 20.0
         },
         {
-          "code": "002957",
-          "name": "科瑞技术",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 4.0,
-          "pctChange": 10.01
-        },
-        {
-          "code": "603757",
-          "name": "大元泵业",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 3.32,
-          "pctChange": 10.0
-        },
-        {
-          "code": "603090",
-          "name": "宏盛股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 1.89,
-          "pctChange": 10.01
-        },
-        {
-          "code": "603956",
-          "name": "威派格",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 1.88,
-          "pctChange": 10.08
-        },
-        {
-          "code": "001306",
-          "name": "夏厦精密",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 0.7,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002747",
-          "name": "埃斯顿",
+          "code": "603072",
+          "name": "天和磁材",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 23.08,
-          "pctChange": 10.0
-        },
-        {
-          "code": "300607",
-          "name": "拓斯达",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 15.19,
-          "pctChange": 20.0
-        },
-        {
-          "code": "002931",
-          "name": "锋龙股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 14.64,
-          "pctChange": 10.01
-        },
-        {
-          "code": "000837",
-          "name": "秦川机床",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 6.97,
-          "pctChange": 9.96
-        },
-        {
-          "code": "000410",
-          "name": "沈阳机床",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 6.36,
-          "pctChange": 10.0
-        },
-        {
-          "code": "300720",
-          "name": "海川智能",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 5.43,
-          "pctChange": 20.0
-        },
-        {
-          "code": "688071",
-          "name": "华依科技",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 5.18,
-          "pctChange": 20.01
-        },
-        {
-          "code": "300984",
-          "name": "金沃股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 4.82,
-          "pctChange": 19.99
-        },
-        {
-          "code": "002026",
-          "name": "山东威达",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 4.67,
-          "pctChange": 9.97
-        },
-        {
-          "code": "002445",
-          "name": "中南文化",
-          "tag": "T字板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "t",
-          "amount": 3.68,
-          "pctChange": 10.03
-        },
-        {
-          "code": "600545",
-          "name": "卓郎智能",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 2.65,
-          "pctChange": 9.93
-        },
-        {
-          "code": "002150",
-          "name": "正泰电源",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 2.01,
-          "pctChange": 10.01
-        },
-        {
-          "code": "605288",
-          "name": "凯迪股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.95,
+          "amount": 2.09,
           "pctChange": 9.99
-        },
-        {
-          "code": "002774",
-          "name": "快意电梯",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.94,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002849",
-          "name": "威星智能",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.91,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002248",
-          "name": "华东数控",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.68,
-          "pctChange": 9.99
-        },
-        {
-          "code": "002535",
-          "name": "林州重机",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.65,
-          "pctChange": 10.0
-        },
-        {
-          "code": "300946",
-          "name": "恒而达",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.31,
-          "pctChange": 20.0
-        },
-        {
-          "code": "603500",
-          "name": "祥和实业",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 0.89,
-          "pctChange": 9.97
-        },
-        {
-          "code": "001239",
-          "name": "永达股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 0.67,
-          "pctChange": 9.99
-        },
-        {
-          "code": "920870",
-          "name": "恒进感应",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 0.54,
-          "pctChange": 30.0
-        },
-        {
-          "code": "600560",
-          "name": "金自天正",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 0.47,
-          "pctChange": 10.0
         }
       ]
     },
     {
       "title": "电子",
-      "collapsed": true,
+      "collapsed": false,
       "stocks": [
         {
-          "code": "603386",
-          "name": "骏亚科技",
+          "code": "603186",
+          "name": "华正新材",
           "tag": "3连板",
           "tagKind": "up",
           "streak": 3,
           "sealType": "turnover",
-          "amount": 2.16,
-          "pctChange": 10.02
-        },
-        {
-          "code": "600520",
-          "name": "三佳科技",
-          "tag": "一字3板",
-          "tagKind": "up",
-          "streak": 3,
-          "sealType": "one",
-          "amount": 0.66,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002384",
-          "name": "东山精密",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 153.78,
-          "pctChange": 10.0
-        },
-        {
-          "code": "603986",
-          "name": "兆易创新",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 143.74,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002371",
-          "name": "北方华创",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 99.71,
-          "pctChange": 10.0
-        },
-        {
-          "code": "600183",
-          "name": "生益科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 95.8,
-          "pctChange": 9.99
-        },
-        {
-          "code": "600584",
-          "name": "长电科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 74.56,
-          "pctChange": 10.0
-        },
-        {
-          "code": "688820",
-          "name": "盛合晶微",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 62.21,
-          "pctChange": 20.0
-        },
-        {
-          "code": "002156",
-          "name": "通富微电",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 60.79,
-          "pctChange": 9.99
-        },
-        {
-          "code": "603893",
-          "name": "瑞芯微",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 59.49,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002916",
-          "name": "深南电路",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 52.16,
-          "pctChange": 10.0
-        },
-        {
-          "code": "001309",
-          "name": "德明利",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 47.91,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002436",
-          "name": "兴森科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 39.56,
-          "pctChange": 10.0
-        },
-        {
-          "code": "600641",
-          "name": "先导基电",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 36.19,
-          "pctChange": 10.01
-        },
-        {
-          "code": "603629",
-          "name": "利通电子",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 26.94,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002409",
-          "name": "雅克科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 24.75,
-          "pctChange": 10.0
-        },
-        {
-          "code": "688195",
-          "name": "腾景科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 21.34,
-          "pctChange": 20.0
-        },
-        {
-          "code": "603186",
-          "name": "华正新材",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 18.3,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002484",
-          "name": "江海股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 16.89,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002222",
-          "name": "福晶科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 16.19,
-          "pctChange": 10.01
-        },
-        {
-          "code": "600330",
-          "name": "天通股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 15.83,
-          "pctChange": 10.01
-        },
-        {
-          "code": "300843",
-          "name": "胜蓝股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 15.2,
-          "pctChange": 20.0
-        },
-        {
-          "code": "605358",
-          "name": "立昂微",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 13.56,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002119",
-          "name": "康强电子",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 10.68,
-          "pctChange": 9.99
-        },
-        {
-          "code": "603626",
-          "name": "科森科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 10.29,
-          "pctChange": 10.01
-        },
-        {
-          "code": "688535",
-          "name": "华海诚科",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 10.02,
-          "pctChange": 20.0
-        },
-        {
-          "code": "603773",
-          "name": "沃格光电",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 9.06,
-          "pctChange": 9.99
-        },
-        {
-          "code": "600353",
-          "name": "旭光电子",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 8.96,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002947",
-          "name": "恒铭达",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 7.38,
-          "pctChange": 10.0
-        },
-        {
-          "code": "003031",
-          "name": "中瓷电子",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 7.08,
-          "pctChange": 10.0
-        },
-        {
-          "code": "000062",
-          "name": "深圳华强",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 3.21,
-          "pctChange": 10.0
-        },
-        {
-          "code": "603297",
-          "name": "永新光学",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 2.35,
+          "amount": 25.74,
           "pctChange": 10.0
         },
         {
           "code": "603061",
           "name": "金海通",
-          "tag": "T字2板",
+          "tag": "3连板",
           "tagKind": "up",
-          "streak": 2,
-          "sealType": "t",
-          "amount": 2.25,
+          "streak": 3,
+          "sealType": "turnover",
+          "amount": 16.71,
           "pctChange": 10.0
         },
         {
-          "code": "605118",
-          "name": "力鼎光电",
-          "tag": "2连板",
+          "code": "600641",
+          "name": "先导基电",
+          "tag": "3连板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 3,
           "sealType": "turnover",
-          "amount": 2.19,
-          "pctChange": 10.02
+          "amount": 11.09,
+          "pctChange": 9.99
         },
         {
-          "code": "603052",
-          "name": "可川科技",
-          "tag": "2连板",
+          "code": "000823",
+          "name": "超声电子",
+          "tag": "首板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 1.52,
-          "pctChange": 10.01
-        },
-        {
-          "code": "603303",
-          "name": "得邦照明",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 1.37,
+          "amount": 50.74,
           "pctChange": 9.98
         },
         {
-          "code": "300115",
-          "name": "长盈精密",
+          "code": "002076",
+          "name": "星光股份",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 36.14,
-          "pctChange": 20.0
-        },
-        {
-          "code": "603435",
-          "name": "嘉德利",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.19,
-          "pctChange": 9.99
-        }
-      ]
-    },
-    {
-      "title": "计算机",
-      "collapsed": true,
-      "stocks": [
-        {
-          "code": "002197",
-          "name": "证通电子",
-          "tag": "一字4板",
-          "tagKind": "up",
-          "streak": 4,
-          "sealType": "one",
-          "amount": 0.31,
-          "pctChange": 10.05
-        },
-        {
-          "code": "002261",
-          "name": "拓维信息",
-          "tag": "一字3板",
-          "tagKind": "up",
-          "streak": 3,
-          "sealType": "one",
-          "amount": 2.91,
-          "pctChange": 10.02
-        },
-        {
-          "code": "000158",
-          "name": "常山北明",
-          "tag": "一字3板",
-          "tagKind": "up",
-          "streak": 3,
-          "sealType": "one",
-          "amount": 1.33,
-          "pctChange": 10.02
-        },
-        {
-          "code": "300339",
-          "name": "润和软件",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 52.83,
-          "pctChange": 20.01
-        },
-        {
-          "code": "000034",
-          "name": "神州数码",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 12.21,
-          "pctChange": 10.02
-        },
-        {
-          "code": "301391",
-          "name": "卡莱特",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 11.62,
-          "pctChange": 20.0
-        },
-        {
-          "code": "301316",
-          "name": "慧博云通",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 8.95,
-          "pctChange": 20.0
-        },
-        {
-          "code": "001339",
-          "name": "智微智能",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 8.45,
-          "pctChange": 10.0
-        },
-        {
-          "code": "300663",
-          "name": "科蓝软件",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 6.26,
-          "pctChange": 20.03
-        },
-        {
-          "code": "600410",
-          "name": "华胜天成",
-          "tag": "一字2板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "one",
-          "amount": 6.26,
-          "pctChange": 10.0
-        },
-        {
-          "code": "603636",
-          "name": "南威软件",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 5.71,
-          "pctChange": 10.01
-        },
-        {
-          "code": "300925",
-          "name": "法本信息",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 5.64,
-          "pctChange": 19.98
-        },
-        {
-          "code": "603990",
-          "name": "麦迪科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 5.55,
-          "pctChange": 9.99
-        },
-        {
-          "code": "002990",
-          "name": "盛视科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 4.56,
-          "pctChange": 9.99
-        },
-        {
-          "code": "600589",
-          "name": "大位科技",
-          "tag": "T字2板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "t",
-          "amount": 3.78,
+          "amount": 5.13,
           "pctChange": 9.95
         },
         {
-          "code": "603496",
-          "name": "恒为科技",
-          "tag": "2连板",
+          "code": "600130",
+          "name": "波导股份",
+          "tag": "首板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 3.73,
-          "pctChange": 10.02
-        },
-        {
-          "code": "600797",
-          "name": "浙大网新",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 2.8,
+          "amount": 1.95,
           "pctChange": 10.0
         },
         {
-          "code": "300047",
-          "name": "天源迪科",
-          "tag": "一字2板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "one",
-          "amount": 2.09,
-          "pctChange": 20.0
-        },
-        {
-          "code": "002642",
-          "name": "荣联科技",
-          "tag": "一字2板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "one",
-          "amount": 1.59,
-          "pctChange": 10.04
-        },
-        {
-          "code": "002368",
-          "name": "太极股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 1.35,
-          "pctChange": 10.03
-        },
-        {
-          "code": "000409",
-          "name": "云鼎科技",
-          "tag": "T字2板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "t",
-          "amount": 0.86,
-          "pctChange": 9.98
-        },
-        {
-          "code": "300556",
-          "name": "丝路视觉",
+          "code": "002992",
+          "name": "宝明科技",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 9.12,
-          "pctChange": 19.98
-        },
-        {
-          "code": "603516",
-          "name": "淳中科技",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 7.24,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002268",
-          "name": "电科网安",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 4.02,
-          "pctChange": 10.02
-        },
-        {
-          "code": "688489",
-          "name": "三未信安",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 2.61,
-          "pctChange": 19.98
-        },
-        {
-          "code": "003029",
-          "name": "吉大正元",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.97,
-          "pctChange": 9.98
-        },
-        {
-          "code": "603232",
-          "name": "格尔软件",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.05,
-          "pctChange": 9.97
-        }
-      ]
-    },
-    {
-      "title": "汽车",
-      "collapsed": false,
-      "stocks": [
-        {
-          "code": "000700",
-          "name": "模塑科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 12.75,
-          "pctChange": 9.97
-        },
-        {
-          "code": "002536",
-          "name": "飞龙股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 10.38,
+          "amount": 0.97,
           "pctChange": 9.99
-        },
-        {
-          "code": "002048",
-          "name": "宁波华翔",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 9.73,
-          "pctChange": 9.98
-        },
-        {
-          "code": "603119",
-          "name": "浙江荣泰",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 9.0,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002708",
-          "name": "光洋股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 6.02,
-          "pctChange": 10.0
-        },
-        {
-          "code": "603009",
-          "name": "北特科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 4.7,
-          "pctChange": 10.01
-        },
-        {
-          "code": "603306",
-          "name": "华懋科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 3.45,
-          "pctChange": 10.0
-        },
-        {
-          "code": "603040",
-          "name": "新坐标",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 3.07,
-          "pctChange": 9.99
-        },
-        {
-          "code": "603950",
-          "name": "长源东谷",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 2.7,
-          "pctChange": 9.99
-        },
-        {
-          "code": "003033",
-          "name": "征和工业",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 1.11,
-          "pctChange": 9.99
-        },
-        {
-          "code": "301550",
-          "name": "斯菱智驱",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 21.59,
-          "pctChange": 20.0
-        },
-        {
-          "code": "002472",
-          "name": "双环传动",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 21.03,
-          "pctChange": 10.0
-        },
-        {
-          "code": "600699",
-          "name": "均胜电子",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 16.37,
-          "pctChange": 9.98
-        },
-        {
-          "code": "603179",
-          "name": "新泉股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 15.12,
-          "pctChange": 9.99
-        },
-        {
-          "code": "000559",
-          "name": "万向钱潮",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 11.15,
-          "pctChange": 9.99
-        },
-        {
-          "code": "300652",
-          "name": "雷迪克",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 5.84,
-          "pctChange": 20.01
-        },
-        {
-          "code": "605018",
-          "name": "长华集团",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 5.47,
-          "pctChange": 9.97
-        },
-        {
-          "code": "603809",
-          "name": "豪能股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 3.94,
-          "pctChange": 10.01
-        },
-        {
-          "code": "603286",
-          "name": "日盈电子",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 3.91,
-          "pctChange": 10.0
-        },
-        {
-          "code": "605133",
-          "name": "嵘泰股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 2.14,
-          "pctChange": 9.98
-        },
-        {
-          "code": "300695",
-          "name": "兆丰股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.66,
-          "pctChange": 20.0
         }
       ]
     },
@@ -1344,594 +162,64 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "603051",
-          "name": "鹿山新材",
-          "tag": "T字3板",
-          "tagKind": "up",
-          "streak": 3,
-          "sealType": "t",
-          "amount": 2.87,
-          "pctChange": 10.02
-        },
-        {
-          "code": "601208",
-          "name": "东材科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 19.02,
-          "pctChange": 9.99
-        },
-        {
-          "code": "000510",
-          "name": "新金路",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 5.38,
-          "pctChange": 9.99
-        },
-        {
-          "code": "603683",
-          "name": "晶华新材",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 3.73,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002971",
-          "name": "和远气体",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 3.23,
-          "pctChange": 9.99
-        },
-        {
-          "code": "600367",
-          "name": "红星发展",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 6.12,
-          "pctChange": 9.99
-        },
-        {
-          "code": "688179",
-          "name": "阿拉丁",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 4.47,
-          "pctChange": 20.0
-        },
-        {
-          "code": "688203",
-          "name": "海正生材",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 3.46,
-          "pctChange": 19.97
-        },
-        {
-          "code": "002734",
-          "name": "利民股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.66,
-          "pctChange": 10.03
-        },
-        {
-          "code": "002037",
-          "name": "保利联合",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.16,
-          "pctChange": 10.05
-        },
-        {
-          "code": "000731",
-          "name": "四川美丰",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 0.89,
-          "pctChange": 9.97
-        },
-        {
-          "code": "001325",
-          "name": "元创股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 0.79,
-          "pctChange": 10.01
-        },
-        {
           "code": "600165",
           "name": "宁科生物",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 0.35,
+          "pctChange": 10.11
+        },
+        {
+          "code": "002165",
+          "name": "红 宝 丽",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 0.73,
-          "pctChange": 9.92
-        }
-      ]
-    },
-    {
-      "title": "通信",
-      "collapsed": false,
-      "stocks": [
-        {
-          "code": "000889",
-          "name": "中嘉博创",
-          "tag": "一字3板",
-          "tagKind": "up",
-          "streak": 3,
-          "sealType": "one",
-          "amount": 0.6,
-          "pctChange": 10.0
+          "amount": 11.8,
+          "pctChange": 9.94
         },
         {
-          "code": "600487",
-          "name": "亨通光电",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 87.18,
-          "pctChange": 9.99
-        },
-        {
-          "code": "600105",
-          "name": "永鼎股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 29.83,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002281",
-          "name": "光迅科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 29.66,
-          "pctChange": 10.01
-        },
-        {
-          "code": "600498",
-          "name": "烽火通信",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 27.7,
-          "pctChange": 10.01
-        },
-        {
-          "code": "601869",
-          "name": "长飞光纤",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 26.89,
-          "pctChange": 10.0
-        },
-        {
-          "code": "603236",
-          "name": "移远通信",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 24.76,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002929",
-          "name": "润建股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 18.67,
-          "pctChange": 9.99
-        },
-        {
-          "code": "002897",
-          "name": "意华股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 2.41,
-          "pctChange": 10.01
-        },
-        {
-          "code": "603220",
-          "name": "中贝通信",
-          "tag": "一字2板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "one",
-          "amount": 1.36,
-          "pctChange": 10.03
-        },
-        {
-          "code": "603421",
-          "name": "鼎信通讯",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 1.26,
-          "pctChange": 9.96
-        },
-        {
-          "code": "002792",
-          "name": "通宇通讯",
+          "code": "000525",
+          "name": "红太阳",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 7.91,
-          "pctChange": 10.02
-        },
-        {
-          "code": "002902",
-          "name": "铭普光磁",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 5.28,
-          "pctChange": 10.03
-        }
-      ]
-    },
-    {
-      "title": "电力设备",
-      "collapsed": false,
-      "stocks": [
-        {
-          "code": "002298",
-          "name": "中电鑫龙",
-          "tag": "3连板",
-          "tagKind": "up",
-          "streak": 3,
-          "sealType": "turnover",
-          "amount": 5.58,
+          "amount": 5.34,
           "pctChange": 10.05
         },
         {
-          "code": "003021",
-          "name": "兆威机电",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 6.97,
-          "pctChange": 10.0
-        },
-        {
-          "code": "001393",
-          "name": "维通利",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 2.68,
-          "pctChange": 10.01
-        },
-        {
-          "code": "603728",
-          "name": "鸣志电器",
+          "code": "002585",
+          "name": "双星新材",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 6.49,
-          "pctChange": 10.0
-        },
-        {
-          "code": "000922",
-          "name": "佳电股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 2.11,
-          "pctChange": 10.06
-        },
-        {
-          "code": "002892",
-          "name": "科力尔",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.71,
-          "pctChange": 10.06
-        },
-        {
-          "code": "601908",
-          "name": "京运通",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.56,
-          "pctChange": 10.04
-        },
-        {
-          "code": "600525",
-          "name": "长园集团",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.09,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002857",
-          "name": "三晖电气",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 0.64,
-          "pctChange": 10.02
-        }
-      ]
-    },
-    {
-      "title": "建筑",
-      "collapsed": false,
-      "stocks": [
-        {
-          "code": "603030",
-          "name": "全筑股份",
-          "tag": "一字5板",
-          "tagKind": "up",
-          "streak": 5,
-          "sealType": "one",
-          "amount": 1.28,
-          "pctChange": 10.13
-        },
-        {
-          "code": "002081",
-          "name": "金 螳 螂",
-          "tag": "3连板",
-          "tagKind": "up",
-          "streak": 3,
-          "sealType": "turnover",
-          "amount": 16.54,
-          "pctChange": 9.96
-        },
-        {
-          "code": "603929",
-          "name": "亚翔集成",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 5.22,
-          "pctChange": 10.0
-        },
-        {
-          "code": "603163",
-          "name": "圣晖集成",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 1.75,
-          "pctChange": 10.01
-        },
-        {
-          "code": "603955",
-          "name": "灵动股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 1.19,
-          "pctChange": 10.01
-        },
-        {
-          "code": "605178",
-          "name": "时空科技",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 0.44,
-          "pctChange": 10.0
-        },
-        {
-          "code": "605287",
-          "name": "德才股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 4.67,
-          "pctChange": 10.01
-        },
-        {
-          "code": "603007",
-          "name": "顺景科技",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.23,
-          "pctChange": 10.14
-        }
-      ]
-    },
-    {
-      "title": "传媒",
-      "collapsed": false,
-      "stocks": [
-        {
-          "code": "600825",
-          "name": "新华传媒",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 26.56,
+          "amount": 4.38,
           "pctChange": 10.03
         },
         {
-          "code": "605168",
-          "name": "三人行",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 3.62,
-          "pctChange": 10.0
-        },
-        {
-          "code": "301313",
-          "name": "凡拓数创",
+          "code": "603067",
+          "name": "振华股份",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 35.78,
-          "pctChange": 20.0
-        },
-        {
-          "code": "600715",
-          "name": "文投控股",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 19.26,
-          "pctChange": 10.18
-        },
-        {
-          "code": "000676",
-          "name": "智度股份",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 9.59,
-          "pctChange": 10.06
-        },
-        {
-          "code": "601595",
-          "name": "上海电影",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 8.48,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002905",
-          "name": "金逸影视",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.25,
-          "pctChange": 9.98
-        }
-      ]
-    },
-    {
-      "title": "家电",
-      "collapsed": false,
-      "stocks": [
-        {
-          "code": "600839",
-          "name": "四川长虹",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 34.03,
-          "pctChange": 9.95
-        },
-        {
-          "code": "600619",
-          "name": "海立股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 11.41,
+          "amount": 3.98,
           "pctChange": 10.02
         },
         {
-          "code": "002290",
-          "name": "禾盛新材",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 4.56,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002403",
-          "name": "爱仕达",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 2.8,
-          "pctChange": 9.98
-        },
-        {
-          "code": "002723",
-          "name": "小崧股份",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 0.68,
-          "pctChange": 10.04
-        },
-        {
-          "code": "002242",
-          "name": "九阳股份",
+          "code": "605033",
+          "name": "美邦股份",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 50.06,
-          "pctChange": 10.01
+          "amount": 0.6,
+          "pctChange": 10.03
         }
       ]
     },
@@ -1940,136 +228,294 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "002872",
-          "name": "天圣制药",
-          "tag": "5连板",
-          "tagKind": "up",
-          "streak": 5,
-          "sealType": "turnover",
-          "amount": 3.04,
-          "pctChange": 10.01
-        },
-        {
           "code": "000766",
           "name": "通化金马",
-          "tag": "2连板",
+          "tag": "一字3板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 3,
+          "sealType": "one",
+          "amount": 0.77,
+          "pctChange": 10.03
+        },
+        {
+          "code": "002166",
+          "name": "莱茵生物",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 1.26,
+          "amount": 2.95,
+          "pctChange": 9.93
+        },
+        {
+          "code": "002900",
+          "name": "哈三联",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 1.86,
           "pctChange": 9.99
         },
         {
-          "code": "600222",
-          "name": "太龙药业",
+          "code": "000518",
+          "name": "四环生物",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 1.52,
+          "amount": 0.99,
           "pctChange": 10.07
         },
         {
-          "code": "603880",
-          "name": "南卫股份",
+          "code": "000504",
+          "name": "南华生物",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 0.78,
+          "amount": 0.55,
+          "pctChange": 9.99
+        },
+        {
+          "code": "002742",
+          "name": "冀衡医药",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 0.53,
           "pctChange": 10.09
         }
       ]
     },
     {
-      "title": "国防军工",
+      "title": "食品饮料",
       "collapsed": false,
       "stocks": [
         {
-          "code": "688629",
-          "name": "华丰科技",
+          "code": "000716",
+          "name": "黑芝麻",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 50.31,
-          "pctChange": 20.0
+          "amount": 7.68,
+          "pctChange": 10.0
         },
         {
-          "code": "002025",
-          "name": "航天电器",
+          "code": "600381",
+          "name": "青海春天",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 12.12,
-          "pctChange": 10.01
+          "amount": 1.24,
+          "pctChange": 9.95
         },
         {
-          "code": "002338",
-          "name": "奥普光电",
-          "tag": "2连板",
+          "code": "000995",
+          "name": "皇台酒业",
+          "tag": "首板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 4.36,
+          "amount": 7.44,
           "pctChange": 9.99
         },
         {
-          "code": "688636",
-          "name": "智明达",
-          "tag": "2连板",
+          "code": "001318",
+          "name": "阳光乳业",
+          "tag": "首板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 3.86,
-          "pctChange": 19.99
+          "amount": 5.13,
+          "pctChange": 10.0
+        },
+        {
+          "code": "603711",
+          "name": "香飘飘",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 1.21,
+          "pctChange": 9.99
         }
       ]
     },
     {
-      "title": "有色",
+      "title": "机械设备",
       "collapsed": false,
       "stocks": [
         {
-          "code": "605376",
-          "name": "博迁新材",
+          "code": "300984",
+          "name": "金沃股份",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 13.07,
+          "amount": 11.65,
+          "pctChange": 19.99
+        },
+        {
+          "code": "603500",
+          "name": "祥和实业",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 1.6,
+          "pctChange": 10.02
+        },
+        {
+          "code": "002943",
+          "name": "宇晶股份",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 2.92,
           "pctChange": 10.0
         },
         {
-          "code": "000962",
-          "name": "东方钽业",
-          "tag": "2连板",
+          "code": "600980",
+          "name": "北矿科技",
+          "tag": "首板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 9.09,
-          "pctChange": 9.99
-        },
+          "amount": 1.62,
+          "pctChange": 10.02
+        }
+      ]
+    },
+    {
+      "title": "汽车",
+      "collapsed": false,
+      "stocks": [
         {
-          "code": "603663",
-          "name": "三祥新材",
-          "tag": "2连板",
+          "code": "603009",
+          "name": "北特科技",
+          "tag": "3连板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 3,
           "sealType": "turnover",
-          "amount": 5.18,
-          "pctChange": 9.99
-        },
-        {
-          "code": "603124",
-          "name": "江南新材",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 4.15,
+          "amount": 11.71,
           "pctChange": 10.0
+        },
+        {
+          "code": "603306",
+          "name": "华懋科技",
+          "tag": "3连板",
+          "tagKind": "up",
+          "streak": 3,
+          "sealType": "turnover",
+          "amount": 10.35,
+          "pctChange": 10.01
+        },
+        {
+          "code": "001233",
+          "name": "海安集团",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 3.45,
+          "pctChange": 9.99
+        },
+        {
+          "code": "002105",
+          "name": "信隆健康",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 0.43,
+          "pctChange": 10.09
+        }
+      ]
+    },
+    {
+      "title": "计算机",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "002197",
+          "name": "证通电子",
+          "tag": "一字5板",
+          "tagKind": "up",
+          "streak": 5,
+          "sealType": "one",
+          "amount": 1.95,
+          "pctChange": 9.95
+        },
+        {
+          "code": "002261",
+          "name": "拓维信息",
+          "tag": "T字4板",
+          "tagKind": "up",
+          "streak": 4,
+          "sealType": "t",
+          "amount": 19.88,
+          "pctChange": 10.01
+        },
+        {
+          "code": "000158",
+          "name": "常山北明",
+          "tag": "一字4板",
+          "tagKind": "up",
+          "streak": 4,
+          "sealType": "one",
+          "amount": 2.72,
+          "pctChange": 10.0
+        },
+        {
+          "code": "003029",
+          "name": "吉大正元",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 2.43,
+          "pctChange": 9.98
+        }
+      ]
+    },
+    {
+      "title": "房地产",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "000002",
+          "name": "万 科Ａ",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 13.31,
+          "pctChange": 10.14
+        },
+        {
+          "code": "600743",
+          "name": "华远控股",
+          "tag": "T字板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "t",
+          "amount": 1.63,
+          "pctChange": 10.06
+        },
+        {
+          "code": "002968",
+          "name": "新大正",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 0.8,
+          "pctChange": 9.95
         }
       ]
     },
@@ -2078,44 +524,96 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "002144",
-          "name": "宏达高科",
-          "tag": "4连板",
-          "tagKind": "up",
-          "streak": 4,
-          "sealType": "turnover",
-          "amount": 5.73,
-          "pctChange": 10.01
-        },
-        {
           "code": "000026",
           "name": "飞亚达",
-          "tag": "2连板",
+          "tag": "3连板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 3,
           "sealType": "turnover",
-          "amount": 1.66,
+          "amount": 2.68,
           "pctChange": 10.02
         },
         {
           "code": "603608",
           "name": "天创股份",
-          "tag": "一字2板",
+          "tag": "一字3板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 3,
           "sealType": "one",
-          "amount": 0.31,
-          "pctChange": 10.0
+          "amount": 0.28,
+          "pctChange": 10.01
         },
         {
-          "code": "300901",
-          "name": "中胤科技",
+          "code": "605003",
+          "name": "众望布艺",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 1.96,
-          "pctChange": 19.97
+          "amount": 0.85,
+          "pctChange": 9.98
+        }
+      ]
+    },
+    {
+      "title": "通信",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "002281",
+          "name": "光迅科技",
+          "tag": "3连板",
+          "tagKind": "up",
+          "streak": 3,
+          "sealType": "turnover",
+          "amount": 61.41,
+          "pctChange": 10.0
+        },
+        {
+          "code": "300563",
+          "name": "神宇股份",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 5.76,
+          "pctChange": 20.0
+        },
+        {
+          "code": "688592",
+          "name": "司南导航",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 1.05,
+          "pctChange": 19.99
+        }
+      ]
+    },
+    {
+      "title": "公用事业",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "000993",
+          "name": "闽东电力",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 12.51,
+          "pctChange": 9.98
+        },
+        {
+          "code": "600505",
+          "name": "西昌电力",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 0.65,
+          "pctChange": 10.05
         }
       ]
     },
@@ -2126,156 +624,48 @@
         {
           "code": "603739",
           "name": "蔚蓝生物",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 1.92,
-          "pctChange": 9.98
-        },
-        {
-          "code": "600467",
-          "name": "好当家",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 15.95,
-          "pctChange": 10.0
-        },
-        {
-          "code": "600371",
-          "name": "万向德农",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 8.3,
-          "pctChange": 10.04
-        }
-      ]
-    },
-    {
-      "title": "轻工制造",
-      "collapsed": false,
-      "stocks": [
-        {
-          "code": "002565",
-          "name": "顺灏股份",
-          "tag": "3连板",
+          "tag": "一字3板",
           "tagKind": "up",
           "streak": 3,
-          "sealType": "turnover",
-          "amount": 19.0,
-          "pctChange": 10.03
+          "sealType": "one",
+          "amount": 1.66,
+          "pctChange": 10.02
         },
         {
-          "code": "002631",
-          "name": "德尔未来",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 2.91,
-          "pctChange": 10.0
-        },
-        {
-          "code": "603226",
-          "name": "菲林格尔",
+          "code": "002868",
+          "name": "绿康生化",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 0.97,
-          "pctChange": 10.0
+          "amount": 0.14,
+          "pctChange": 10.01
         }
       ]
     },
     {
-      "title": "食品饮料",
+      "title": "环保",
       "collapsed": false,
       "stocks": [
         {
-          "code": "600186",
-          "name": "莲花控股",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 34.85,
-          "pctChange": 9.99
-        },
-        {
-          "code": "000716",
-          "name": "黑芝麻",
+          "code": "000711",
+          "name": "京蓝科技",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 1.9,
-          "pctChange": 10.0
+          "amount": 16.3,
+          "pctChange": 9.95
         },
         {
-          "code": "600381",
-          "name": "青海春天",
-          "tag": "一字板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "one",
-          "amount": 0.07,
-          "pctChange": 9.9
-        }
-      ]
-    },
-    {
-      "title": "交通运输",
-      "collapsed": false,
-      "stocks": [
-        {
-          "code": "002930",
-          "name": "宏川智慧",
-          "tag": "一字2板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "one",
-          "amount": 0.21,
-          "pctChange": 10.03
-        },
-        {
-          "code": "300873",
-          "name": "海晨股份",
+          "code": "000544",
+          "name": "中原环保",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 3.43,
-          "pctChange": 20.02
-        }
-      ]
-    },
-    {
-      "title": "公用事业",
-      "collapsed": false,
-      "stocks": [
-        {
-          "code": "603080",
-          "name": "新疆火炬",
-          "tag": "一字2板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "one",
-          "amount": 0.22,
-          "pctChange": 9.98
-        },
-        {
-          "code": "603105",
-          "name": "芯能科技",
-          "tag": "首板",
-          "tagKind": "up",
-          "streak": 1,
-          "sealType": "turnover",
-          "amount": 1.63,
-          "pctChange": 10.0
+          "amount": 1.5,
+          "pctChange": 9.95
         }
       ]
     },
@@ -2284,24 +674,30 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "002344",
-          "name": "海宁皮城",
-          "tag": "一字2板",
+          "code": "600738",
+          "name": "丽尚国潮",
+          "tag": "一字板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "one",
-          "amount": 0.32,
-          "pctChange": 10.0
-        },
+          "amount": 0.18,
+          "pctChange": 9.94
+        }
+      ]
+    },
+    {
+      "title": "国防军工",
+      "collapsed": false,
+      "stocks": [
         {
-          "code": "000151",
-          "name": "中成股份",
+          "code": "002265",
+          "name": "建设工业",
           "tag": "首板",
           "tagKind": "up",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 1.37,
-          "pctChange": 9.96
+          "amount": 4.08,
+          "pctChange": 10.0
         }
       ]
     },
@@ -2310,24 +706,46 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "603256",
-          "name": "宏和科技",
-          "tag": "2连板",
+          "code": "002457",
+          "name": "青龙管业",
+          "tag": "首板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 13.41,
-          "pctChange": 10.0
-        },
+          "amount": 1.62,
+          "pctChange": 10.03
+        }
+      ]
+    },
+    {
+      "title": "建筑",
+      "collapsed": false,
+      "stocks": [
         {
-          "code": "002785",
-          "name": "万里石",
-          "tag": "2连板",
+          "code": "605178",
+          "name": "时空科技",
+          "tag": "T字3板",
           "tagKind": "up",
-          "streak": 2,
+          "streak": 3,
+          "sealType": "t",
+          "amount": 3.0,
+          "pctChange": 10.0
+        }
+      ]
+    },
+    {
+      "title": "电力设备",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "605378",
+          "name": "野马电池",
+          "tag": "首板",
+          "tagKind": "up",
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 3.36,
-          "pctChange": 10.01
+          "amount": 1.02,
+          "pctChange": 10.02
         }
       ]
     },
@@ -2338,54 +756,250 @@
         {
           "code": "603373",
           "name": "安邦护卫",
-          "tag": "一字3板",
+          "tag": "一字4板",
           "tagKind": "up",
-          "streak": 3,
+          "streak": 4,
           "sealType": "one",
-          "amount": 0.18,
+          "amount": 0.14,
           "pctChange": 10.01
+        }
+      ]
+    },
+    {
+      "title": "跌停·农林牧渔",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "600467",
+          "name": "好当家",
+          "tag": "农林牧渔",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 13.42,
+          "pctChange": -10.05
         },
         {
-          "code": "300688",
-          "name": "创业黑马",
-          "tag": "首板",
-          "tagKind": "up",
+          "code": "002548",
+          "name": "金新农",
+          "tag": "农林牧渔",
+          "tagKind": "down",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 8.52,
-          "pctChange": 20.0
+          "amount": 5.91,
+          "pctChange": -9.9
         }
       ]
     },
     {
-      "title": "房地产",
+      "title": "跌停·机械设备",
       "collapsed": false,
       "stocks": [
         {
-          "code": "600246",
-          "name": "万通发展",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
+          "code": "000530",
+          "name": "冰山冷热",
+          "tag": "机械设备",
+          "tagKind": "down",
+          "streak": 1,
           "sealType": "turnover",
-          "amount": 10.37,
-          "pctChange": 9.99
+          "amount": 19.11,
+          "pctChange": -10.01
+        },
+        {
+          "code": "002685",
+          "name": "华东重机",
+          "tag": "机械设备",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 17.99,
+          "pctChange": -10.05
         }
       ]
     },
     {
-      "title": "环保",
+      "title": "跌停·纺织服饰",
       "collapsed": false,
       "stocks": [
         {
-          "code": "603686",
-          "name": "福龙马",
-          "tag": "首板",
-          "tagKind": "up",
+          "code": "600156",
+          "name": "华升股份",
+          "tag": "纺织服饰",
+          "tagKind": "down",
           "streak": 1,
           "sealType": "turnover",
-          "amount": 2.87,
-          "pctChange": 10.0
+          "amount": 5.45,
+          "pctChange": -10.03
+        },
+        {
+          "code": "002144",
+          "name": "宏达高科",
+          "tag": "纺织服饰",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "t",
+          "amount": 2.77,
+          "pctChange": -10.01
+        }
+      ]
+    },
+    {
+      "title": "跌停·交通运输",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "601188",
+          "name": "龙江交通",
+          "tag": "交通运输",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 7.73,
+          "pctChange": -10.09
+        }
+      ]
+    },
+    {
+      "title": "跌停·传媒",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "600825",
+          "name": "新华传媒",
+          "tag": "传媒",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 18.36,
+          "pctChange": -10.0
+        }
+      ]
+    },
+    {
+      "title": "跌停·医药医疗",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "600671",
+          "name": "天目药业",
+          "tag": "医药医疗",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 1.77,
+          "pctChange": -10.02
+        }
+      ]
+    },
+    {
+      "title": "跌停·商贸",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "600814",
+          "name": "杭州解百",
+          "tag": "商贸",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 9.13,
+          "pctChange": -9.95
+        }
+      ]
+    },
+    {
+      "title": "跌停·国防军工",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "002651",
+          "name": "利君股份",
+          "tag": "国防军工",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 8.41,
+          "pctChange": -9.96
+        }
+      ]
+    },
+    {
+      "title": "跌停·家电",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "002242",
+          "name": "九阳股份",
+          "tag": "家电",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "t",
+          "amount": 27.67,
+          "pctChange": -10.01
+        }
+      ]
+    },
+    {
+      "title": "跌停·汽车",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "603960",
+          "name": "克来机电",
+          "tag": "汽车",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "t",
+          "amount": 2.46,
+          "pctChange": -9.99
+        }
+      ]
+    },
+    {
+      "title": "跌停·计算机",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "002771",
+          "name": "真视通",
+          "tag": "计算机",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "one",
+          "amount": 0.81,
+          "pctChange": -9.98
+        }
+      ]
+    },
+    {
+      "title": "跌停·轻工制造",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "600103",
+          "name": "青山纸业",
+          "tag": "轻工制造",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 15.65,
+          "pctChange": -10.02
+        }
+      ]
+    },
+    {
+      "title": "跌停·通信",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "002148",
+          "name": "北纬科技",
+          "tag": "通信",
+          "tagKind": "down",
+          "streak": 1,
+          "sealType": "turnover",
+          "amount": 12.38,
+          "pctChange": -9.98
         }
       ]
     }
