@@ -1,39 +1,33 @@
 {
-  "date": "20261209",
+  "date": "20261210",
   "title": "昨日涨跌停",
   "note": "由 stock-web backend/jobs/board_export.py 生成，勿手改",
   "defaultCollapsed": false,
   "layout": "flow",
   "columns": [
     {
-      "title": "5连板",
-      "collapsed": false,
-      "stocks": [
-        {
-          "code": "002268",
-          "name": "电科网安",
-          "tag": "5连板",
-          "tagKind": "up",
-          "streak": 5,
-          "sealType": "turnover",
-          "amount": 40.93,
-          "pctChange": 10.02
-        }
-      ]
-    },
-    {
       "title": "4连板",
       "collapsed": false,
       "stocks": [
         {
-          "code": "000521",
-          "name": "长虹美菱",
-          "tag": "T字4板",
+          "code": "601579",
+          "name": "会稽山",
+          "tag": "4连板",
           "tagKind": "up",
           "streak": 4,
-          "sealType": "t",
-          "amount": 20.31,
-          "pctChange": 10.05
+          "sealType": "turnover",
+          "amount": 23.04,
+          "pctChange": 9.98
+        },
+        {
+          "code": "000721",
+          "name": "西安饮食",
+          "tag": "4连板",
+          "tagKind": "up",
+          "streak": 4,
+          "sealType": "turnover",
+          "amount": 5.51,
+          "pctChange": 10.07
         }
       ]
     },
@@ -42,34 +36,44 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "601579",
-          "name": "会稽山",
+          "code": "002467",
+          "name": "二六三",
           "tag": "3连板",
           "tagKind": "up",
           "streak": 3,
           "sealType": "turnover",
-          "amount": 24.1,
-          "pctChange": 9.99
+          "amount": 12.1,
+          "pctChange": 10.06
         },
         {
-          "code": "603040",
-          "name": "新坐标",
+          "code": "603360",
+          "name": "百傲化学",
           "tag": "3连板",
           "tagKind": "up",
           "streak": 3,
           "sealType": "turnover",
-          "amount": 5.22,
-          "pctChange": 10.0
+          "amount": 10.17,
+          "pctChange": 10.04
         },
         {
-          "code": "000721",
-          "name": "西安饮食",
+          "code": "603316",
+          "name": "诚邦股份",
+          "tag": "3连板",
+          "tagKind": "up",
+          "streak": 3,
+          "sealType": "turnover",
+          "amount": 5.23,
+          "pctChange": 9.97
+        },
+        {
+          "code": "002786",
+          "name": "银宝山新",
           "tag": "一字3板",
           "tagKind": "up",
           "streak": 3,
           "sealType": "one",
-          "amount": 0.93,
-          "pctChange": 10.06
+          "amount": 0.38,
+          "pctChange": 9.94
         }
       ]
     },
@@ -78,104 +82,74 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "002164",
-          "name": "宁波东力",
+          "code": "002017",
+          "name": "东信和平",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 22.89,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002456",
-          "name": "欧菲光",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 22.58,
+          "amount": 6.36,
           "pctChange": 10.03
         },
         {
-          "code": "600467",
-          "name": "好当家",
+          "code": "000888",
+          "name": "峨眉山Ａ",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 17.36,
-          "pctChange": 10.06
-        },
-        {
-          "code": "002467",
-          "name": "二六三",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 8.95,
+          "amount": 6.2,
           "pctChange": 9.98
         },
         {
-          "code": "600255",
-          "name": "鑫科材料",
+          "code": "603203",
+          "name": "快克智能",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 8.27,
-          "pctChange": 9.86
+          "amount": 4.01,
+          "pctChange": 10.0
         },
         {
-          "code": "603360",
-          "name": "百傲化学",
+          "code": "600749",
+          "name": "西藏旅游",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 4.63,
-          "pctChange": 9.98
+          "amount": 3.07,
+          "pctChange": 9.97
         },
         {
-          "code": "002338",
-          "name": "奥普光电",
+          "code": "603357",
+          "name": "设计总院",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 4.03,
+          "amount": 2.47,
+          "pctChange": 10.07
+        },
+        {
+          "code": "605366",
+          "name": "宏柏新材",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 0.89,
           "pctChange": 10.01
         },
         {
-          "code": "600173",
-          "name": "卧龙新能",
+          "code": "603370",
+          "name": "华新精科",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 2.46,
-          "pctChange": 10.08
-        },
-        {
-          "code": "603316",
-          "name": "诚邦股份",
-          "tag": "T字2板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "t",
-          "amount": 0.69,
-          "pctChange": 10.0
-        },
-        {
-          "code": "002786",
-          "name": "银宝山新",
-          "tag": "一字2板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "one",
-          "amount": 0.37,
-          "pctChange": 10.0
+          "amount": 0.76,
+          "pctChange": 10.01
         }
       ]
     }
