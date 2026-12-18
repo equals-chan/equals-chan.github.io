@@ -1,38 +1,32 @@
 {
-  "date": "20261217",
+  "date": "20261218",
   "title": "昨日涨跌停",
   "note": "由 stock-web backend/jobs/board_export.py 生成，勿手改",
   "defaultCollapsed": false,
   "layout": "flow",
   "columns": [
     {
-      "title": "4连板",
-      "collapsed": false,
-      "stocks": [
-        {
-          "code": "600376",
-          "name": "首开股份",
-          "tag": "T字4板",
-          "tagKind": "up",
-          "streak": 4,
-          "sealType": "t",
-          "amount": 11.2,
-          "pctChange": 10.09
-        }
-      ]
-    },
-    {
       "title": "3连板",
       "collapsed": false,
       "stocks": [
         {
-          "code": "600877",
-          "name": "电科芯片",
-          "tag": "T字3板",
+          "code": "002045",
+          "name": "国光电器",
+          "tag": "一字3板",
           "tagKind": "up",
           "streak": 3,
-          "sealType": "t",
-          "amount": 6.69,
+          "sealType": "one",
+          "amount": 9.17,
+          "pctChange": 9.97
+        },
+        {
+          "code": "000586",
+          "name": "汇源通信",
+          "tag": "3连板",
+          "tagKind": "up",
+          "streak": 3,
+          "sealType": "turnover",
+          "amount": 5.82,
           "pctChange": 10.04
         }
       ]
@@ -42,80 +36,100 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "002467",
-          "name": "二六三",
+          "code": "002368",
+          "name": "太极股份",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 28.89,
-          "pctChange": 10.04
+          "amount": 9.32,
+          "pctChange": 9.98
         },
         {
-          "code": "603728",
-          "name": "鸣志电器",
+          "code": "002724",
+          "name": "海洋王",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 16.83,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002045",
-          "name": "国光电器",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 4.03,
-          "pctChange": 9.97
-        },
-        {
-          "code": "300608",
-          "name": "思特奇",
-          "tag": "2连板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "turnover",
-          "amount": 3.81,
-          "pctChange": 20.0
-        },
-        {
-          "code": "000586",
-          "name": "汇源通信",
-          "tag": "一字2板",
-          "tagKind": "up",
-          "streak": 2,
-          "sealType": "one",
-          "amount": 0.93,
+          "amount": 6.97,
           "pctChange": 9.96
         },
         {
-          "code": "601777",
-          "name": "千里科技",
+          "code": "001317",
+          "name": "三羊马",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 5.03,
+          "pctChange": 10.01
+        },
+        {
+          "code": "000573",
+          "name": "粤宏远Ａ",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 4.04,
+          "pctChange": 9.98
+        },
+        {
+          "code": "000881",
+          "name": "中广核技",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 3.5,
+          "pctChange": 10.08
+        },
+        {
+          "code": "002583",
+          "name": "海能达",
           "tag": "一字2板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "one",
-          "amount": 0.62,
-          "pctChange": 10.03
+          "amount": 2.24,
+          "pctChange": 9.98
+        },
+        {
+          "code": "603578",
+          "name": "三星新材",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 1.81,
+          "pctChange": 9.95
+        },
+        {
+          "code": "002660",
+          "name": "茂硕电源",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 1.43,
+          "pctChange": 10.01
         }
       ]
     },
     {
-      "title": "4连跌停",
+      "title": "5连跌停",
       "collapsed": false,
       "stocks": [
         {
           "code": "000656",
           "name": "金科股份",
-          "tag": "4连跌停",
+          "tag": "5连跌停",
           "tagKind": "down",
-          "streak": 4,
+          "streak": 5,
           "sealType": "one",
-          "amount": 0.09,
-          "pctChange": -9.52
+          "amount": 0.05,
+          "pctChange": -10.53
         }
       ]
     },
@@ -124,24 +138,14 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "002685",
-          "name": "华东重机",
+          "code": "002506",
+          "name": "协鑫集成",
           "tag": "3连跌停",
           "tagKind": "down",
           "streak": 3,
-          "sealType": "turnover",
-          "amount": 31.44,
-          "pctChange": -9.96
-        },
-        {
-          "code": "002642",
-          "name": "荣联科技",
-          "tag": "3连跌停",
-          "tagKind": "down",
-          "streak": 3,
-          "sealType": "turnover",
-          "amount": 22.32,
-          "pctChange": -10.0
+          "sealType": "one",
+          "amount": 0.71,
+          "pctChange": -9.82
         }
       ]
     },
@@ -150,24 +154,14 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "000890",
-          "name": "法尔胜",
+          "code": "000926",
+          "name": "福星股份",
           "tag": "2连跌停",
           "tagKind": "down",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 3.3,
-          "pctChange": -9.97
-        },
-        {
-          "code": "002506",
-          "name": "协鑫集成",
-          "tag": "2连跌停",
-          "tagKind": "down",
-          "streak": 2,
-          "sealType": "one",
-          "amount": 0.6,
-          "pctChange": -9.94
+          "amount": 1.56,
+          "pctChange": -10.42
         }
       ]
     }
