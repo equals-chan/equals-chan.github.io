@@ -1,5 +1,5 @@
 {
-  "date": "20261221",
+  "date": "20261222",
   "title": "昨日涨跌停",
   "note": "由 stock-web backend/jobs/board_export.py 生成，勿手改",
   "defaultCollapsed": false,
@@ -10,14 +10,14 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "002045",
-          "name": "国光电器",
-          "tag": "4连板",
+          "code": "000573",
+          "name": "粤宏远Ａ",
+          "tag": "一字4板",
           "tagKind": "up",
           "streak": 4,
-          "sealType": "turnover",
-          "amount": 31.09,
-          "pctChange": 10.03
+          "sealType": "one",
+          "amount": 0.37,
+          "pctChange": 10.04
         }
       ]
     },
@@ -26,54 +26,14 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "002724",
-          "name": "海洋王",
+          "code": "000796",
+          "name": "凯撒旅业",
           "tag": "3连板",
           "tagKind": "up",
           "streak": 3,
           "sealType": "turnover",
-          "amount": 13.3,
-          "pctChange": 10.01
-        },
-        {
-          "code": "002368",
-          "name": "太极股份",
-          "tag": "3连板",
-          "tagKind": "up",
-          "streak": 3,
-          "sealType": "turnover",
-          "amount": 3.51,
-          "pctChange": 9.99
-        },
-        {
-          "code": "603578",
-          "name": "三星新材",
-          "tag": "3连板",
-          "tagKind": "up",
-          "streak": 3,
-          "sealType": "turnover",
-          "amount": 2.01,
-          "pctChange": 10.06
-        },
-        {
-          "code": "002583",
-          "name": "海能达",
-          "tag": "一字3板",
-          "tagKind": "up",
-          "streak": 3,
-          "sealType": "one",
-          "amount": 1.85,
-          "pctChange": 10.05
-        },
-        {
-          "code": "000573",
-          "name": "粤宏远Ａ",
-          "tag": "一字3板",
-          "tagKind": "up",
-          "streak": 3,
-          "sealType": "one",
-          "amount": 0.51,
-          "pctChange": 10.06
+          "amount": 4.89,
+          "pctChange": 9.95
         }
       ]
     },
@@ -82,50 +42,126 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "000888",
-          "name": "峨眉山Ａ",
+          "code": "000525",
+          "name": "红太阳",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 13.16,
+          "amount": 13.87,
+          "pctChange": 9.98
+        },
+        {
+          "code": "603712",
+          "name": "七一二",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 10.34,
           "pctChange": 10.03
         },
         {
-          "code": "603360",
-          "name": "百傲化学",
+          "code": "603080",
+          "name": "新疆火炬",
           "tag": "2连板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "turnover",
-          "amount": 7.01,
-          "pctChange": 9.97
+          "amount": 8.86,
+          "pctChange": 10.0
         },
         {
-          "code": "000796",
-          "name": "凯撒旅业",
+          "code": "605118",
+          "name": "力鼎光电",
+          "tag": "T字2板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "t",
+          "amount": 7.12,
+          "pctChange": 9.99
+        },
+        {
+          "code": "603777",
+          "name": "来伊份",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 3.72,
+          "pctChange": 10.01
+        },
+        {
+          "code": "603293",
+          "name": "埃泰克",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 3.03,
+          "pctChange": 10.01
+        },
+        {
+          "code": "001325",
+          "name": "元创股份",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 2.73,
+          "pctChange": 10.01
+        },
+        {
+          "code": "000736",
+          "name": "中交发展",
+          "tag": "2连板",
+          "tagKind": "up",
+          "streak": 2,
+          "sealType": "turnover",
+          "amount": 1.51,
+          "pctChange": 10.05
+        },
+        {
+          "code": "002482",
+          "name": "广田集团",
           "tag": "一字2板",
           "tagKind": "up",
           "streak": 2,
           "sealType": "one",
-          "amount": 0.78,
-          "pctChange": 10.06
+          "amount": 0.72,
+          "pctChange": 10.31
         }
       ]
     },
     {
-      "title": "6连跌停",
+      "title": "7连跌停",
       "collapsed": false,
       "stocks": [
         {
           "code": "000656",
           "name": "金科股份",
-          "tag": "6连跌停",
+          "tag": "7连跌停",
           "tagKind": "down",
-          "streak": 6,
+          "streak": 7,
           "sealType": "one",
-          "amount": 0.06,
-          "pctChange": -9.8
+          "amount": 0.14,
+          "pctChange": -10.87
+        }
+      ]
+    },
+    {
+      "title": "4连跌停",
+      "collapsed": false,
+      "stocks": [
+        {
+          "code": "000926",
+          "name": "福星股份",
+          "tag": "4连跌停",
+          "tagKind": "down",
+          "streak": 4,
+          "sealType": "one",
+          "amount": 0.17,
+          "pctChange": -10.39
         }
       ]
     },
@@ -134,14 +170,24 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "000926",
-          "name": "福星股份",
+          "code": "002269",
+          "name": "美邦服饰",
           "tag": "3连跌停",
           "tagKind": "down",
           "streak": 3,
-          "sealType": "turnover",
-          "amount": 0.44,
-          "pctChange": -10.47
+          "sealType": "one",
+          "amount": 0.2,
+          "pctChange": -9.52
+        },
+        {
+          "code": "002146",
+          "name": "荣盛发展",
+          "tag": "3连跌停",
+          "tagKind": "down",
+          "streak": 3,
+          "sealType": "one",
+          "amount": 0.11,
+          "pctChange": -9.84
         }
       ]
     },
@@ -150,34 +196,24 @@
       "collapsed": false,
       "stocks": [
         {
-          "code": "600606",
-          "name": "绿地控股",
+          "code": "603580",
+          "name": "艾艾精工",
           "tag": "2连跌停",
           "tagKind": "down",
           "streak": 2,
-          "sealType": "one",
-          "amount": 0.88,
-          "pctChange": -10.2
+          "sealType": "t",
+          "amount": 2.53,
+          "pctChange": -10.0
         },
         {
-          "code": "002146",
-          "name": "荣盛发展",
+          "code": "605255",
+          "name": "天普股份",
           "tag": "2连跌停",
           "tagKind": "down",
           "streak": 2,
           "sealType": "one",
-          "amount": 0.55,
-          "pctChange": -10.29
-        },
-        {
-          "code": "002269",
-          "name": "美邦服饰",
-          "tag": "2连跌停",
-          "tagKind": "down",
-          "streak": 2,
-          "sealType": "one",
-          "amount": 0.26,
-          "pctChange": -9.68
+          "amount": 0.09,
+          "pctChange": -10.0
         }
       ]
     }
